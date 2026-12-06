@@ -2,8 +2,8 @@
 <manifest>
 
   <remote  name="halcyon"
-           fetch="https://github.com/halcyonproject"
-           revision="17.0" />
+           fetch="https://github.com/hlcyn-callalily"
+           revision="17.2" />
 
   <remote  name="lineage"
            fetch="https://github.com/LineageOS"
