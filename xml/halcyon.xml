@@ -45,6 +45,9 @@
   <project path="external/setupcompat" name="external_setupcompat" remote="halcyon" />
   <project path="external/wpa_supplicant_8" name="external_wpa_supplicant_8" remote="halcyon" />
 
+  <!-- External -->
+  <project path="external/zstd" name="external_zstd" remote="halcyon" />
+
   <!-- Frameworks -->
   <project path="frameworks/av" name="frameworks_av" remote="halcyon" />
   <project path="frameworks/base" name="frameworks_base" remote="halcyon" />
@@ -54,11 +57,13 @@
 
   <!-- Hardware -->
   <project path="hardware/interfaces" name="hardware_interfaces" remote="halcyon" />
+  <project path="hardware/lineage/compat" name="hardware_lineage_compat" remote="halcyon" />
 
   <!-- Kernel -->
   <project path="kernel/configs" name="kernel_configs" remote="halcyon" />
 
   <!-- Packages -->
+  <project path="packages/modules/adb" name="packages_modules_adb" remote="halcyon" />
   <project path="packages/apps/Aperture" name="packages_apps_Aperture" remote="halcyon" />
   <project path="packages/apps/Contacts" name="packages_apps_Contacts" remote="halcyon" />
   <project path="packages/apps/DeskClock" name="packages_apps_DeskClock" remote="halcyon" />

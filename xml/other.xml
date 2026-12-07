@@ -16,17 +16,14 @@
   <project path="external/chromium-webview/prebuilt/arm64" name="android_external_chromium-webview_prebuilt_arm64" remote="lineage" revision="main" />
   <project path="external/chromium-webview/prebuilt/x86" name="android_external_chromium-webview_prebuilt_x86" remote="lineage" revision="main" />
   <project path="external/chromium-webview/prebuilt/x86_64" name="android_external_chromium-webview_prebuilt_x86_64" remote="lineage" revision="main" />
-  <project path="external/dng_sdk" name="android_external_dng_sdk" remote="lineage" revision="lineage-24.0" />
   <project path="external/dtc" name="android_external_dtc" remote="lineage" />
   <project path="external/e2fsprogs" name="android_external_e2fsprogs" remote="lineage" />
   <project path="external/exfatprogs" name="android_external_exfatprogs" remote="lineage" />
-  <project path="external/freetype" name="android_external_freetype" remote="lineage" />
   <project path="external/gptfdisk" name="android_external_gptfdisk" remote="lineage" />
   <project path="external/hplip" name="android_external_hplip" remote="lineage" />
   <project path="external/htop" name="android_external_htop" remote="lineage" />
   <project path="external/libcupsfilters" name="android_external_libcupsfilters" remote="lineage" />
   <project path="external/libhevc" name="android_external_libhevc" remote="lineage" />
-  <project path="external/libjxl" name="android_external_libjxl" remote="lineage" />
   <project path="external/libncurses" name="android_external_libncurses" remote="lineage" />
   <project path="external/libpng" name="android_external_libpng" remote="lineage" />
   <project path="external/libppd" name="android_external_libppd" remote="lineage" />
@@ -35,16 +32,13 @@
   <project path="external/ntfs-3g" name="android_external_ntfs-3g" remote="lineage" />
   <project path="external/openssh" name="android_external_openssh" remote="lineage" />
   <project path="external/rsync" name="android_external_rsync" remote="lineage" />
-  <project path="external/selinux" name="android_external_selinux" remote="lineage" />
   <project path="external/tinycompress" name="android_external_tinycompress" remote="lineage" />
   <!-- <project path="external/tinyxml" name="android_external_tinyxml" remote="lineage" revision="lineage-23.0" /> -->
   <project path="external/tremolo" name="android_external_tremolo" remote="lineage" />
   <project path="external/unrar" name="android_external_unrar" remote="lineage" />
   <project path="external/vim" name="android_external_vim" remote="lineage" />
-  <project path="external/zstd" name="android_external_zstd" remote="lineage" />
 
   <!-- Frameworks -->
-  <project path="frameworks/hardware/interfaces" name="android_frameworks_hardware_interfaces" remote="lineage" />
 
   <!-- Hardware -->
   <project path="hardware/google/camera" name="android_hardware_google_camera" remote="lineage" />
@@ -52,7 +46,6 @@
   <project path="hardware/google/pixel" name="android_hardware_google_pixel" remote="lineage" />
   <project path="hardware/google/pixel-sepolicy" name="android_hardware_google_pixel-sepolicy" remote="lineage" />
   <project path="hardware/libhardware" name="android_hardware_libhardware" remote="lineage" />
-  <project path="hardware/lineage/compat" name="android_hardware_lineage_compat" remote="lineage" />
   <project path="hardware/lineage/generic-ims" name="android_hardware_lineage_generic-ims" remote="lineage" />
   <project path="hardware/lineage/interfaces" name="android_hardware_lineage_interfaces" remote="lineage" />
   <project path="hardware/nxp/nfc" name="android_hardware_nxp_nfc" remote="lineage" />
@@ -63,19 +56,10 @@
   <project path="packages/apps/EuiccPolicy" name="android_packages_apps_EuiccPolicy" remote="lineage" />
   <project path="packages/apps/FMRadio" name="android_packages_apps_FMRadio" remote="lineage" />
   <project path="packages/apps/ManagedProvisioning" name="android_packages_apps_ManagedProvisioning" remote="lineage" />
-  <project path="packages/modules/adb" name="android_packages_modules_adb" remote="lineage" />
-  <project path="packages/modules/CellBroadcastService" name="android_packages_modules_CellBroadcastService" remote="lineage" />
   <project path="packages/modules/CrashRecovery" name="android_packages_modules_CrashRecovery" remote="lineage" />
   <project path="packages/modules/ImsMedia" name="android_packages_modules_ImsMedia" remote="lineage" />
   <project path="packages/modules/IntentResolver" name="android_packages_modules_IntentResolver" remote="lineage" />
-  <project path="packages/modules/Media" name="android_packages_modules_Media" remote="lineage" />
   <project path="packages/modules/NeuralNetworks" name="android_packages_modules_NeuralNetworks" remote="lineage" />
-  <project path="packages/modules/Nfc" name="android_packages_modules_Nfc" remote="lineage" />
-  <project path="packages/modules/Profiling" name="android_packages_modules_Profiling" remote="lineage" />
-  <project path="packages/modules/Telephony" name="android_packages_modules_Telephony" remote="lineage" />
-  <project path="packages/modules/Uwb" name="android_packages_modules_Uwb" remote="lineage" />
-  <project path="packages/modules/Wifi" name="android_packages_modules_Wifi" remote="lineage" />
-  <project path="packages/providers/MediaProvider" name="android_packages_providers_MediaProvider" remote="lineage" />
   <project path="packages/resources/devicesettings" name="android_packages_resources_devicesettings" remote="lineage" />
   <project path="packages/services/BuiltInPrintService" name="android_packages_services_BuiltInPrintService" remote="lineage" />
   <project path="packages/services/DeviceAsWebcam" name="android_packages_services_DeviceAsWebcam" remote="lineage" />
@@ -92,8 +76,6 @@
   <project path="prebuilts/tools-halcyon" name="android_prebuilts_tools-lineage" clone-depth="1" remote="lineage" />
 
   <!-- System -->
-  <project path="system/apex" name="android_system_apex" remote="lineage" />
-  <project path="system/bpf" name="android_system_bpf" remote="lineage" />
   <project path="system/gsid" name="android_system_gsid" remote="lineage" />
   <project path="system/memory/libdmabufheap" name="android_system_memory_libdmabufheap" remote="lineage" />
   <project path="system/memory/libion" name="android_system_memory_libion" remote="lineage" />
