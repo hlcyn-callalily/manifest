@@ -37,7 +37,7 @@
   <project path="external/rsync" name="android_external_rsync" remote="lineage" />
   <project path="external/selinux" name="android_external_selinux" remote="lineage" />
   <project path="external/tinycompress" name="android_external_tinycompress" remote="lineage" />
-  <project path="external/tinyxml" name="android_external_tinyxml" remote="lineage" revision="lineage-23.0" />
+  <!-- <project path="external/tinyxml" name="android_external_tinyxml" remote="lineage" revision="lineage-23.0" /> -->
   <project path="external/tremolo" name="android_external_tremolo" remote="lineage" />
   <project path="external/unrar" name="android_external_unrar" remote="lineage" />
   <project path="external/vim" name="android_external_vim" remote="lineage" />
