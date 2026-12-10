@@ -29,7 +29,6 @@
 
   <!-- External -->
   <remove-project name="platform/external/zstd" />
-  <remove-project name="platform/external/aac" />
   <remove-project name="platform/external/avb" />
   <remove-project name="platform/external/bouncycastle" />
   <remove-project name="platform/external/chromium-webview" />
@@ -57,7 +56,6 @@
 
   <!-- Hardware -->
   <remove-project name="platform/hardware/interfaces" />
-  <remove-project name="platform/hardware/google/camera" />
   <remove-project name="platform/hardware/google/interfaces" />
   <remove-project name="platform/hardware/libhardware" />
   <remove-project name="platform/hardware/nxp/nfc" />
@@ -77,8 +75,7 @@
   <remove-project name="platform/packages/apps/DocumentsUI" />
   <remove-project name="platform/packages/apps/Gallery" />
   <remove-project name="platform/packages/apps/Gallery2" />
-  <remove-project name="platform/packages/apps/Launcher3" />
-  <remove-project name="platform/packages/apps/ManagedProvisioning" />
+  <!-- <remove-project name="platform/packages/apps/Launcher3" /> -->
   <remove-project name="platform/packages/apps/Messaging" />
   <remove-project name="platform/packages/apps/Settings" />
   <remove-project name="platform/packages/apps/ThemePicker" />
@@ -86,10 +83,6 @@
   <remove-project name="platform/packages/inputmethods/LatinIME" />
   <remove-project name="platform/packages/modules/Bluetooth" />
   <remove-project name="platform/packages/modules/Connectivity" />
-  <remove-project name="platform/packages/modules/CrashRecovery" />
-  <remove-project name="platform/packages/modules/ImsMedia" />
-  <remove-project name="platform/packages/modules/IntentResolver" />
-  <remove-project name="platform/packages/modules/NeuralNetworks" />
   <remove-project name="platform/packages/providers/TelephonyProvider" />
   <remove-project name="platform/packages/services/BuiltInPrintService" />
   <remove-project name="platform/packages/services/DeviceAsWebcam" />

@@ -5,7 +5,6 @@
   <project path="device/lineage/sepolicy" name="android_device_lineage_sepolicy" remote="lineage" />
 
   <!-- External -->
-  <project path="external/aac" name="android_external_aac" remote="lineage" />
   <project path="external/avb" name="android_external_avb" remote="lineage" />
   <project path="external/bash" name="android_external_bash" remote="lineage" />
   <project path="external/chromium-webview/patches" name="android_external_chromium-webview_patches" remote="lineage" revision="main">
@@ -41,7 +40,6 @@
   <!-- Frameworks -->
 
   <!-- Hardware -->
-  <project path="hardware/google/camera" name="android_hardware_google_camera" remote="lineage" />
   <project path="hardware/google/interfaces" name="android_hardware_google_interfaces" remote="lineage" />
   <project path="hardware/google/pixel" name="android_hardware_google_pixel" remote="lineage" />
   <project path="hardware/google/pixel-sepolicy" name="android_hardware_google_pixel-sepolicy" remote="lineage" />
@@ -55,12 +53,7 @@
   <!-- Packages -->
   <project path="packages/apps/EuiccPolicy" name="android_packages_apps_EuiccPolicy" remote="lineage" />
   <project path="packages/apps/FMRadio" name="android_packages_apps_FMRadio" remote="lineage" />
-  <project path="packages/apps/ManagedProvisioning" name="android_packages_apps_ManagedProvisioning" remote="lineage" />
-  <project path="packages/modules/CrashRecovery" name="android_packages_modules_CrashRecovery" remote="lineage" />
-  <project path="packages/modules/ImsMedia" name="android_packages_modules_ImsMedia" remote="lineage" />
-  <project path="packages/modules/IntentResolver" name="android_packages_modules_IntentResolver" remote="lineage" />
-  <project path="packages/modules/NeuralNetworks" name="android_packages_modules_NeuralNetworks" remote="lineage" />
-  <project path="packages/resources/devicesettings" name="android_packages_resources_devicesettings" remote="lineage" />
+  <project path="packages/resources/devicesettings" name="packages_resources_devicesettings" remote="halcyon" />
   <project path="packages/services/BuiltInPrintService" name="android_packages_services_BuiltInPrintService" remote="lineage" />
   <project path="packages/services/DeviceAsWebcam" name="android_packages_services_DeviceAsWebcam" remote="lineage" />
   <project path="packages/services/Iwlan" name="android_packages_services_Iwlan" remote="lineage" />
@@ -77,7 +70,7 @@
 
   <!-- System -->
   <project path="system/gsid" name="android_system_gsid" remote="lineage" />
-  <project path="system/memory/libdmabufheap" name="android_system_memory_libdmabufheap" remote="lineage" />
+  <project path="system/memory/libdmabufheap" name="system_memory_libdmabufheap" remote="halcyon" />
   <project path="system/memory/libion" name="android_system_memory_libion" remote="lineage" />
 
   <!-- Tools -->

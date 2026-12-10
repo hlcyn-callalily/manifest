@@ -74,7 +74,7 @@
   <project path="packages/apps/FaceUnlock" name="packages_apps_FaceUnlock" remote="halcyon-gitlab" />
   <project path="packages/apps/Freeform" name="packages_apps_Freeform" remote="halcyon" />
   <project path="packages/apps/Glimpse" name="packages_apps_Glimpse" remote="halcyon" />
-  <project path="packages/apps/Nest" name="packages_apps_Nest" remote="halcyon" />
+  <!-- <project path="packages/apps/Nest" name="packages_apps_Nest" remote="halcyon" /> -->
   <project path="packages/apps/Messaging" name="packages_apps_Messaging" remote="halcyon" />
   <project path="packages/apps/Seedvault" name="packages_apps_Seedvault" remote="halcyon" />
   <project path="packages/apps/Settings" name="packages_apps_Settings" remote="halcyon" />
